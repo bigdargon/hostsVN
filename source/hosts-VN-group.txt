@@ -492,6 +492,7 @@ log.sdk.zadn.vn
 #[aka.zdn.vn]
 adtima-static.aka.zdn.vn
 #[zdn.vn]
+dev-adtima-static.zdn.vn
 stc-support-app-brand.zdn.vn
 zaloads-480.zdn.vn
 zplayer-trk.zdn.vn
@@ -1415,6 +1416,7 @@ delivery.vda.viettel.vn
 log.vda.viettel.vn
 vda.viettel.vn
 #[tv360.vn]
+abc3-log.tv360.vn
 log.tv360.vn
 pubads-wiinvent.tv360.vn
 #[shopee.vn]
@@ -1439,3 +1441,6 @@ smartads.tech
 p.smartads.tech
 st.smartads.tech
 t.smartads.tech
+#[meta.vn]
+metrics.meta.vn
+tracking.meta.vn

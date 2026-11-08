@@ -365,6 +365,7 @@ advlion.com
 adwmg.com
 adx-exchange.toast.com
 adx-open-service.youku.com
+adx-track.bluexad.ai
 adx.opera.com
 adx1.com
 adxadserv.com
@@ -451,6 +452,7 @@ analytics.adobe.io
 analytics.agoda.com
 analytics.autodesk.com
 analytics.bigdata.samsung.com
+analytics.brave.com
 analytics.cloud.unity3d.com
 analytics.edgekey.net
 analytics.facebook.com
@@ -645,6 +647,7 @@ betweendigital.com
 bfmio.com
 bi-events-collector.spot.im
 bid.atmtd.com
+bid.novvy.ai
 bid.ssp.bance.jp
 bidadx.com
 bidfilter.com
@@ -800,6 +803,8 @@ clickcdn.co
 clickcease.com
 clicktale.net
 clicktripz.com
+client-logs.gaijin.net
+client-stats.gaijin.net
 clientlogger.marketplace.aws.a2z.com
 clientmetrics-pa.googleapis.com
 clksite.com
@@ -829,6 +834,8 @@ collector-*.pxchk.net
 collector-*.tvsquared.com
 collector-*.us.tvsquared.com
 collector-cdn.github.com
+collector.bsg.brave.com
+collector.bsg.bravesoftware.com
 collector.github.com
 collector.githubapp.com
 collector.scopely.io
@@ -1075,6 +1082,7 @@ fp-cdn.azureedge.net
 fpjs.io
 fqtag.com
 fra-*.braze.eu
+fraud.adjoe.zone
 freshmarketer.com
 fs-client-logger.herokuapp.com
 ftd.agency
@@ -1664,6 +1672,7 @@ pagead.l.google.com
 pages-stats.rbl.ms
 pangle-b.io
 pangle.io
+pangleglobal.com
 pangolin-dsp-toutiao.com
 pangolin-sdk-toutiao-b.com
 pangolin-sdk-toutiao.com
@@ -1761,6 +1770,7 @@ pro-market.net
 prod-collecticon.outlookmobile.com
 prod.*.analytics.console.aws.a2z.com
 prod.*.publishers.advertising.a2z.com
+prod.adjoe.zone
 prod.otel.kaizen.nvidia.com
 prod.uidapi.com
 promo-*.vercel.app
@@ -2022,12 +2032,17 @@ statgw.devtodev.com
 static-doubleclick-net.l.google.com
 static-tracking.klaviyo.com
 static.addtoany.com
+static.ads.brave.com
+static.ads.bravesoftware.com
 static.aprod.scopely.io
 staticstuff.net
 statistic.cj.sina.cn
 stats.addtoany.com
 stats.adobe.com
 stats.avast.com
+stats.brave.com
+stats.bravesoftware.com
+stats.bsg.bravesoftware.com
 stats.paypal.com
 stats.shopify.com
 stats.unity3d.com
@@ -2140,6 +2155,7 @@ tr6.snapchat.com
 trace.qq.com
 track-sdk.customer.io
 track.analytics-data.io
+track.bluexad.ai
 track.customer.io
 track.dictionary.com
 track.starmakerstudios.com
@@ -2155,6 +2171,7 @@ trackhup.com
 tracking-3-9f58.trnox.com
 tracking.intl.miui.com
 tracking.miui.com
+tracking.novvy.ai
 tracking.overwolf.com
 tracking.prd.mz.internal.unity3d.com
 tracking.v.tf.360.cn

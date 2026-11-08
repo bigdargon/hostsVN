@@ -1,8 +1,8 @@
 ! Title: hostsVN Adult
 ! Description: Only include adult domains (Vietnamese language)
-! Last modified: 24 Oct 2026 22:48 UTC+7
-! Version: 2610242248
-! Blocked: 1.939 rules
+! Last modified: 08 Nov 2026 22:51 UTC+7
+! Version: 2611082251
+! Blocked: 1.949 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -441,6 +441,7 @@
 ||heo69.com^
 ||heo69.icu^
 ||heo69.top^
+||heoav.com^
 ||heodamtv.us^
 ||heodem.com^
 ||heohay.com^
@@ -465,6 +466,7 @@
 ||heovl1.com^
 ||heovl1.net^
 ||heovlx.com^
+||heoxvn.blog^
 ||hhentai.net^
 ||hihisex.app^
 ||hihisex.pro^
@@ -557,6 +559,7 @@
 ||javhdz.la^
 ||javhdz.link^
 ||javhdz.one^
+||javhdz.page^
 ||javhdz.pro^
 ||javhdz.pw^
 ||javhdz.red^
@@ -566,6 +569,7 @@
 ||javlxx.com^
 ||javmienphi.live^
 ||javmoi.org^
+||javmup.xin^
 ||javne.net^
 ||javnhat.vip^
 ||javnhatban.pro^
@@ -615,6 +619,7 @@
 ||kichduc.biz^
 ||kichduc.cc^
 ||kieunuvadaigia.xyz^
+||kkphimheo.bond^
 ||kphimsex.xyz^
 ||ktv.bio^
 ||kynudep.net^
@@ -802,6 +807,7 @@
 ||phimhentai.info^
 ||phimhentai.xyz^
 ||phimhentaiz.org^
+||phimheo.bar^
 ||phimheo.biz^
 ||phimheo.fun^
 ||phimheo.net^
@@ -1677,6 +1683,10 @@
 ||vlsex88.one^
 ||vlxphim.me^
 ||vlxvn.beer^
+||vlxvn.bond^
+||vlxvn.com^
+||vlxvn.fans^
+||vlxvn.xin^
 ||vlxx-phimsex.com^
 ||vlxx-vip.com^
 ||vlxx.ac^

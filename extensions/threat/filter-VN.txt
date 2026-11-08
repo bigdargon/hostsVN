@@ -1,8 +1,8 @@
 ! Title: hostsVN Threat
 ! Description: Only include threat domains (Vietnamese language)
-! Last modified: 24 Oct 2026 22:48 UTC+7
-! Version: 2610242248
-! Blocked: 4.382 rules
+! Last modified: 08 Nov 2026 22:51 UTC+7
+! Version: 2611082251
+! Blocked: 4.383 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -653,6 +653,7 @@
 ||email-apple.support^
 ||emoney2017.com^
 ||emoneyspace.com^
+||eng-icloud.com^
 ||eqav33.com^
 ||eqav77.com^
 ||eserbank.com^

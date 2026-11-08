@@ -1,8 +1,8 @@
 ! Title: hostsVN Threat
 ! Description: Only include threat domains
-! Last modified: 24 Oct 2026 22:48 UTC+7
-! Version: 2610242248
-! Blocked: 4.899 rules
+! Last modified: 08 Nov 2026 22:51 UTC+7
+! Version: 2611082251
+! Blocked: 4.900 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -821,6 +821,7 @@
 ||emoneyspace.com^
 ||employee.mywire.org^
 ||en-ledger.com^
+||eng-icloud.com^
 ||entbymo.cfd^
 ||eqav33.com^
 ||eqav77.com^

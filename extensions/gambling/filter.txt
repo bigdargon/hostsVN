@@ -1,8 +1,8 @@
 ! Title: hostsVN Gambling
 ! Description: Only include gambling domains
-! Last modified: 24 Oct 2026 22:48 UTC+7
-! Version: 2610242248
-! Blocked: 65.034 rules
+! Last modified: 08 Nov 2026 22:51 UTC+7
+! Version: 2611082251
+! Blocked: 65.066 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -2594,6 +2594,7 @@
 ||11win.fashion^
 ||11win.free^
 ||11win.garden^
+||11win.gripe^
 ||11win.link^
 ||11win.llc^
 ||11win.mobi^
@@ -10794,6 +10795,8 @@
 ||303ky.com^
 ||303ky.vip^
 ||303kyty.com^
+||303maxwinhoki.club^
+||303maxwinhoki.vip^
 ||303y.net^
 ||303y.vip^
 ||3040022.com^
@@ -31187,6 +31190,7 @@
 ||9bet.photo^
 ||9bet.pink^
 ||9bet.rest^
+||9bet.stream^
 ||9bet.taxi^
 ||9bet.vote^
 ||9bet.win^
@@ -31514,6 +31518,7 @@
 ||admin.99win.host^
 ||adminkachat89.com^
 ||admmin.99win.care^
+||adqc.net^
 ||ads.8live.com^
 ||ads.lvbetpartners.com^
 ||ads.playmay88.top^
@@ -32136,6 +32141,7 @@
 ||api.9bet.krd^
 ||api.9bet.mobi^
 ||api.9bet.photo^
+||api.9bet.stream^
 ||api.9bet.vote^
 ||api.9bet.win^
 ||api.ae888.com^
@@ -32182,6 +32188,7 @@
 ||api.k89.in^
 ||api.k89code.net^
 ||api.ku88.accountant^
+||api.ku88.capital^
 ||api.ku88.cool^
 ||api.ku88.okinawa^
 ||api.ky5528.vip^
@@ -32237,6 +32244,7 @@
 ||api.zelotd.com^
 ||api100.atpman.net^
 ||api100.azhkthg1.net^
+||api100.ezplace1.net^
 ||api2-gateway.go88.com^
 ||api2.debet.uk^
 ||api2.sin88.com^
@@ -36583,6 +36591,7 @@
 ||cdn.y2cdn.com^
 ||cdn2-node-h.tc-cdn.com^
 ||cdn2.vua88.diy^
+||cdn2.vua88.fans^
 ||cdn2.vua88.food^
 ||cdn2.vua88.pub^
 ||cdn65.avcjtodj.com^
@@ -36632,6 +36641,7 @@
 ||cfcrqc.com^
 ||cfg.atpman.net^
 ||cfg.azhkthg1.com^
+||cfg.ezplace1.net^
 ||cfg.gmwin.io^
 ||cfi.vix88.com^
 ||cfi99.com^
@@ -38526,6 +38536,7 @@
 ||du88.click^
 ||du88.club^
 ||du88.com^
+||du88.coupons^
 ||du88.diy^
 ||du88.estate^
 ||du88.fashion^
@@ -39001,6 +39012,7 @@
 ||ezbetline.com^
 ||eze168.com^
 ||ezenen.xyz^
+||ezplace1.net^
 ||ezsgo.com^
 ||ezslot.bet^
 ||ezyez.xyz^
@@ -41280,6 +41292,7 @@
 ||gmt90.com^
 ||gmudah-redirect.com^
 ||gmudah.com^
+||gmwbui.sb21.net^
 ||gmwin.io^
 ||gmxx8899.com^
 ||gnbet.life^
@@ -41455,6 +41468,7 @@
 ||google918k.top^
 ||google9wey8k.vip^
 ||googleadssakhiong.com^
+||googlemobileads.com^
 ||googleplay-u888-358761.w2.app^
 ||googoo1885t.com^
 ||gooobetaffiliates.com^
@@ -41602,6 +41616,7 @@
 ||gw.tot88.store^
 ||gw.zqvnn.com^
 ||gw46.vip^
+||gwbordergiosapp.wenteightapy.com^
 ||gwfd.katawee.net^
 ||gwl7788.com^
 ||gwobpsg.xyz^
@@ -48682,6 +48697,7 @@
 ||ku78.com^
 ||ku7968.com^
 ||ku88.accountant^
+||ku88.capital^
 ||ku88.cool^
 ||ku88.fun^
 ||ku88.okinawa^
@@ -51460,6 +51476,7 @@
 ||mubet.icu^
 ||mubet.info^
 ||mubet.media^
+||mubet.money^
 ||mubet.sh^
 ||mubet.talk^
 ||mubet.tips^
@@ -52198,6 +52215,7 @@
 ||nowincc.com^
 ||nowjili.co^
 ||nowscoreapp.com^
+||nowsgb.sb21.net^
 ||ns222.com^
 ||ns4455.com^
 ||ns777.com^
@@ -53434,6 +53452,7 @@
 ||play.vicclub.host^
 ||play.vicclub.id^
 ||play.vicclub.mx^
+||play.vicclub.name^
 ||play.vicclub.sh^
 ||play.vip79.top^
 ||play.vua72.club^
@@ -54658,6 +54677,7 @@
 ||rrlapp168.com^
 ||rrrbro.xyz^
 ||rrucz.com^
+||rs.static607zgn.com^
 ||rs88.com^
 ||rs88.cyou^
 ||rs88.vip^
@@ -54988,6 +55008,7 @@
 ||sazka.cz^
 ||sb122.com^
 ||sb1bet.com^
+||sb21.net^
 ||sb4009.com^
 ||sb5001.com^
 ||sb5004.com^
@@ -55919,6 +55940,7 @@
 ||socket.9bet.krd^
 ||socket.9bet.mobi^
 ||socket.9bet.photo^
+||socket.9bet.stream^
 ||socket.9bet.vote^
 ||socket.9bet.win^
 ||socket.debet.so^
@@ -55926,6 +55948,7 @@
 ||socket.debet.win^
 ||socket.hdbet.com^
 ||socket.ku88.accountant^
+||socket.ku88.capital^
 ||socket.ku88.cool^
 ||socket.ku88.okinawa^
 ||socket.rainbet.com^
@@ -56273,6 +56296,9 @@
 ||sun79.club^
 ||sun8.win^
 ||sun811.com^
+||sun88.adqc.net^
+||sun88.channel^
+||sun88.moi^
 ||sun88.sc^
 ||sun9.com^
 ||sun9.win^
@@ -57847,6 +57873,7 @@
 ||tx88.photo^
 ||tx88.pink^
 ||tx88.rest^
+||tx88.support^
 ||tx88.top^
 ||tx88.vet^
 ||tx88.vip^
@@ -59219,6 +59246,7 @@
 ||vicclub.ink^
 ||vicclub.legal^
 ||vicclub.mx^
+||vicclub.name^
 ||vicclub.sh^
 ||vicclub.trade^
 ||victorwin555.com^
@@ -59879,6 +59907,7 @@
 ||vua88.club^
 ||vua88.com^
 ||vua88.diy^
+||vua88.fans^
 ||vua88.food^
 ||vua88.host^
 ||vua88.pub^
@@ -61254,6 +61283,7 @@
 ||web.nhatvip.net^
 ||web.playkclub.win^
 ||web.sun8.win^
+||web.sun88.moi^
 ||web.sun88.sc^
 ||web.sunwin.pro^
 ||web.taivb88.biz^
@@ -61998,12 +62028,14 @@
 ||wp.9bet.krd^
 ||wp.9bet.mobi^
 ||wp.9bet.photo^
+||wp.9bet.stream^
 ||wp.9bet.vote^
 ||wp.9bet.win^
 ||wp.appwin79.biz^
 ||wp.debet79.info^
 ||wp.hdbet.com^
 ||wp.ku88.accountant^
+||wp.ku88.capital^
 ||wp.ku88.okinawa^
 ||wp.mibet.net^
 ||wp.nbet.fan^

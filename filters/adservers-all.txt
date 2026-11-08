@@ -1,14 +1,15 @@
 ! Title: hostsVN
 ! Description: Filter contains all ad networks and tracking frequently accessed.
-! Last modified: 24 Oct 2026 22:48 UTC+7
-! Version: 2610242248
-! Blocked: 8.829 rules
+! Last modified: 08 Nov 2026 22:52 UTC+7
+! Version: 2611082252
+! Blocked: 8.871 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
 ||24h-ad.24hstatic.com^
 ||24h-ipad-ad.24hstatic.com^
 ||aanetwork.vn^
+||abc3-log.tv360.vn^
 ||ad-us.24hstatic.com^
 ||ad.accesstrade.vn^
 ||ad.org.vn^
@@ -125,6 +126,7 @@
 ||delivery.vtc.vn^
 ||delivery.vtcnew.com.vn^
 ||delivery.vtcnews.vn^
+||dev-adtima-static.zdn.vn^
 ||distinctrobin.com^
 ||donglogs.com^
 ||dtadnetwork.com^
@@ -206,6 +208,7 @@
 ||mepuzz.com^
 ||metaconex.io^
 ||metrics.coccoc.com^
+||metrics.meta.vn^
 ||mme.zedcdn.me^
 ||mobilead.vn^
 ||mobio.vn^
@@ -310,6 +313,7 @@
 ||tracking.api.media.zapps.vn^
 ||tracking.banner.g6.zing.vn^
 ||tracking.hubs.vn^
+||tracking.meta.vn^
 ||tracking.playzing.g6.zing.vn^
 ||tracking.tv.zing.vn^
 ||tracking.vnncdn.net^
@@ -503,7 +507,9 @@
 ||analytics.explus.vn^
 ||analytics.fsoft.com.vn^
 ||analytics.hebela.vn^
+||analytics.hemeratech.vn^
 ||analytics.hub-js.com^
+||analytics.hvn.works^
 ||analytics.jamstackvietnam.com^
 ||analytics.mobiedu.vn^
 ||analytics.moneycat.vn^
@@ -624,6 +630,8 @@
 ||log.baovanhoa.vn^
 ||log.beecost.com^
 ||log.beecost.vn^
+||log.cand.vn^
+||log.congluan.vn^
 ||log.daibieunhandan.vn^
 ||log.daidoanket.vn^
 ||log.dav.edu.vn^
@@ -643,6 +651,7 @@
 ||log.nhipcaudautu.vn^
 ||log.oto.com.vn^
 ||log.plo.vn^
+||log.rada.vn^
 ||log.saigondautu.com.vn^
 ||log.sggp.org.vn^
 ||log.smoney.vn^
@@ -701,6 +710,7 @@
 ||plausible.vucar.vn^
 ||production-tracking.riviu.co^
 ||proof.sudo.vn^
+||pub.skyads.com.vn^
 ||px.saostar.vn^
 ||q2h0x5l7gj8xdm5wdx8ht5szd4jw8nzq5klt8sr9sk2zjg6mtk0q8xzi0i9z.me^
 ||qc.5giay.vn^
@@ -806,7 +816,6 @@
 ||tracking.fado.vn^
 ||tracking.gapone.vn^
 ||tracking.lsvn.vn^
-||tracking.meta.vn^
 ||tracking.saostar.vn^
 ||tracking.tekoapis.com^
 ||tracking.tinxe.vn^
@@ -815,6 +824,7 @@
 ||tracking.vegaid.vn^
 ||tracking.vietbao.vn^
 ||tracking.viez.vn^
+||tracking.vneconomy.vn^
 ||trackingapi.foody.vn^
 ||trackity.tiki.vn^
 ||traffic.nvcms.net^
@@ -1216,6 +1226,7 @@
 ||adwmg.com^
 ||adx-exchange.toast.com^
 ||adx-open-service.youku.com^
+||adx-track.bluexad.ai^
 ||adx.opera.com^
 ||adx1.com^
 ||adxadserv.com^
@@ -1302,6 +1313,7 @@
 ||analytics.agoda.com^
 ||analytics.autodesk.com^
 ||analytics.bigdata.samsung.com^
+||analytics.brave.com^
 ||analytics.cloud.unity3d.com^
 ||analytics.edgekey.net^
 ||analytics.facebook.com^
@@ -1496,6 +1508,7 @@
 ||bfmio.com^
 ||bi-events-collector.spot.im^
 ||bid.atmtd.com^
+||bid.novvy.ai^
 ||bid.ssp.bance.jp^
 ||bidadx.com^
 ||bidfilter.com^
@@ -1651,6 +1664,8 @@
 ||clickcease.com^
 ||clicktale.net^
 ||clicktripz.com^
+||client-logs.gaijin.net^
+||client-stats.gaijin.net^
 ||clientlogger.marketplace.aws.a2z.com^
 ||clientmetrics-pa.googleapis.com^
 ||clksite.com^
@@ -1680,6 +1695,8 @@
 ||collector-*.tvsquared.com^
 ||collector-*.us.tvsquared.com^
 ||collector-cdn.github.com^
+||collector.bsg.brave.com^
+||collector.bsg.bravesoftware.com^
 ||collector.github.com^
 ||collector.githubapp.com^
 ||collector.scopely.io^
@@ -1926,6 +1943,7 @@
 ||fpjs.io^
 ||fqtag.com^
 ||fra-*.braze.eu^
+||fraud.adjoe.zone^
 ||freshmarketer.com^
 ||fs-client-logger.herokuapp.com^
 ||ftd.agency^
@@ -2515,6 +2533,7 @@
 ||pages-stats.rbl.ms^
 ||pangle-b.io^
 ||pangle.io^
+||pangleglobal.com^
 ||pangolin-dsp-toutiao.com^
 ||pangolin-sdk-toutiao-b.com^
 ||pangolin-sdk-toutiao.com^
@@ -2612,6 +2631,7 @@
 ||prod-collecticon.outlookmobile.com^
 ||prod.*.analytics.console.aws.a2z.com^
 ||prod.*.publishers.advertising.a2z.com^
+||prod.adjoe.zone^
 ||prod.otel.kaizen.nvidia.com^
 ||prod.uidapi.com^
 ||promo-*.vercel.app^
@@ -2873,12 +2893,17 @@
 ||static-doubleclick-net.l.google.com^
 ||static-tracking.klaviyo.com^
 ||static.addtoany.com^
+||static.ads.brave.com^
+||static.ads.bravesoftware.com^
 ||static.aprod.scopely.io^
 ||staticstuff.net^
 ||statistic.cj.sina.cn^
 ||stats.addtoany.com^
 ||stats.adobe.com^
 ||stats.avast.com^
+||stats.brave.com^
+||stats.bravesoftware.com^
+||stats.bsg.bravesoftware.com^
 ||stats.paypal.com^
 ||stats.shopify.com^
 ||stats.unity3d.com^
@@ -2991,6 +3016,7 @@
 ||trace.qq.com^
 ||track-sdk.customer.io^
 ||track.analytics-data.io^
+||track.bluexad.ai^
 ||track.customer.io^
 ||track.dictionary.com^
 ||track.starmakerstudios.com^
@@ -3006,6 +3032,7 @@
 ||tracking-3-9f58.trnox.com^
 ||tracking.intl.miui.com^
 ||tracking.miui.com^
+||tracking.novvy.ai^
 ||tracking.overwolf.com^
 ||tracking.prd.mz.internal.unity3d.com^
 ||tracking.v.tf.360.cn^
@@ -3697,6 +3724,7 @@
 ||ads.forbes.net^
 ||ads.fortunecity.com^
 ||ads.fotosidan.se^
+||ads.funmora.com^
 ||ads.gamespyid.com^
 ||ads.gamigo.de^
 ||ads.gaming-universe.de^
@@ -4171,8 +4199,10 @@
 ||analytics.avcdn.net^
 ||analytics.bitrix.info^
 ||analytics.cdn.live^
+||analytics.cherry-ai.com^
 ||analytics.clickdimensions.com^
 ||analytics.cloudron.io^
+||analytics.consolewebgear.fr^
 ||analytics.convertlanguage.com^
 ||analytics.data.visenze.com^
 ||analytics.digitaldudes.nl^
@@ -4655,6 +4685,7 @@
 ||brutishlylifevoicing.com^
 ||brygella.com^
 ||brynh-lei.com^
+||bspyoibtwrrc.com^
 ||bt.teparytympan.qpon^
 ||btbeacdhrdt.com^
 ||btguqecoelukltw.com^
@@ -4942,6 +4973,7 @@
 ||coinzillatag.com^
 ||cokieshins.com^
 ||collect.analyse.lnearn.com^
+||collect.netshort.net^
 ||collect.usefathom.com^
 ||collect.verify.lnearn.com^
 ||collector.leaddyno.com^
@@ -5020,6 +5052,7 @@
 ||countercentral.com^
 ||counting.kmindex.ru^
 ||coupling-media.de^
+||coverdistilltile.com^
 ||coveredbetting.com^
 ||coxiesthubble.com^
 ||cpaconvtrk.net^
@@ -6357,7 +6390,9 @@
 ||logger.unsplash.com^
 ||logriancesenius.com^
 ||logs.amap.com^
+||logs.dohaxe.com^
 ||logs.ironsrc.mobi^
+||logs.mosevura.com^
 ||logs.netflix.com^
 ||logs.roku.com^
 ||logs.spilgames.com^
@@ -6383,6 +6418,7 @@
 ||lwxoothcoq.com^
 ||lyssapebble.com^
 ||lytics.io^
+||lziawdwi.in^
 ||lzjl.com^
 ||lzoazzruvkze.com^
 ||m.hue11.com^
@@ -6614,6 +6650,7 @@
 ||movve.com^
 ||mpio.io^
 ||mpstat.us^
+||mq.unthrobkeelfat.cfd^
 ||mr-rank.de^
 ||mrskincash.com^
 ||mrycibqutoz.com^
@@ -6772,6 +6809,7 @@
 ||nppmwatch.com^
 ||npttech.com^
 ||nrc.tapas.net^
+||nrnanbwkwd.com^
 ||nrs6ffl9w.com^
 ||ns.zdbb.net^
 ||nsfwadds.com^
@@ -6818,6 +6856,7 @@
 ||obscenesidewalk.com^
 ||obsessfalse.com^
 ||obsoletepaddlevehicular.com^
+||obzdiqozp.in^
 ||oceanicdreamcove.com^
 ||ocio.leadzu.com^
 ||oclasrv.com^
@@ -6980,7 +7019,6 @@
 ||paleleaf.com^
 ||pallet.fm^
 ||panclndhgcpktf.com^
-||pangle.pangleglobal.com^
 ||papaneecorche.com^
 ||papayamobile.com^
 ||papmeatidigbo.com^
@@ -7042,6 +7080,7 @@
 ||performancetrustednetwork.com^
 ||performancing.com^
 ||perigshfnon.com^
+||periodpennavigation.com^
 ||permutive.app^
 ||perr.h-cdn.com^
 ||perryvolleyball.com^
@@ -7455,6 +7494,7 @@
 ||remox.com^
 ||renamereptiliantrance.com^
 ||renderstreamshuttleanalytics.net^
+||rendingdecreasehere.com^
 ||repeatsweater.com^
 ||reporo.net^
 ||report.uc.heytapmobi.com^
@@ -8194,7 +8234,6 @@
 ||track.acqvoluum.com^
 ||track.admitdftb.com^
 ||track.anchorfree.com^
-||track.bluexad.ai^
 ||track.buybestday.com^
 ||track.catrck.net^
 ||track.cbdatatracker.com^
@@ -8355,6 +8394,7 @@
 ||udmserve.net^
 ||udzpel.com^
 ||ueikno.com^
+||ueuee.com^
 ||ufaexpert.com^
 ||ufpcdn.com^
 ||ugroocuw.net^
@@ -8434,6 +8474,7 @@
 ||uyunad.com^
 ||uz.louchefunnel.shop^
 ||v6rxv5coo5.com^
+||vabpfbbtzs.com^
 ||vacationmonday.com^
 ||vaitoasaut.net^
 ||validclick.com^
@@ -8732,6 +8773,7 @@
 ||xymhdmqrjxwl.com^
 ||y.ibsys.com^
 ||yads.c.yimg.jp^
+||yb.hoodoescopses.com^
 ||yb26b.com^
 ||ybrantdigital.com^
 ||ybs2ffs7v.com^
