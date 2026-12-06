@@ -1,8 +1,8 @@
 ! Title: hostsVN Gambling
 ! Description: Only include gambling domains (Vietnamese language)
-! Last modified: 08 Nov 2026 22:51 UTC+7
-! Version: 2611082251
-! Blocked: 3.620 rules
+! Last modified: 06 Dec 2026 23:08 UTC+7
+! Version: 2612062308
+! Blocked: 3.629 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -1134,6 +1134,7 @@
 ||five88chinhhang.com^
 ||fm88.com^
 ||fm88.vip^
+||fo88.rugby^
 ||for88.com^
 ||fullbetvn.com^
 ||fun-dangki.com^
@@ -1345,6 +1346,7 @@
 ||hit.club^
 ||hit1.club^
 ||hit68.net^
+||hitam8.com^
 ||hitclub.bi^
 ||hitclub.blue^
 ||hitclub.cafe^
@@ -1380,6 +1382,8 @@
 ||hotlive.in^
 ||hotlive8.vip^
 ||hubet.com^
+||huvip.food^
+||huvip.surf^
 ||i.b52.club^
 ||i.go88.ca^
 ||i.go88.com^
@@ -2313,6 +2317,7 @@
 ||play.haywin.store^
 ||play.haywin.training^
 ||play.hit.club^
+||play.huvip.surf^
 ||play.im99.com^
 ||play.iwin.bio^
 ||play.lo88.live^
@@ -2434,6 +2439,7 @@
 ||quayso88.com^
 ||quaysogame.com^
 ||quickraiseup.com^
+||quyquytam8.com^
 ||racvl.fun^
 ||record.income88.com^
 ||red88.club^
@@ -2631,6 +2637,7 @@
 ||sk.xibet.vu^
 ||sk.xibet.wtf^
 ||sk.xibet.you^
+||sk.zbet.archi^
 ||sk.zbet.ws^
 ||sky88.bet^
 ||sky88.club^
@@ -3586,12 +3593,14 @@
 ||z1.zbet.tv^
 ||z1.zbet.ws^
 ||zalomomo.com^
+||zbet.archi^
 ||zbet.com^
 ||zbet.dev^
 ||zbet.fun^
 ||zbet.me^
 ||zbet.tv^
 ||zbet.ws^
+||zbetchinhhang.com^
 ||zet88.com^
 ||zo.club^
 ||zo1.win^
