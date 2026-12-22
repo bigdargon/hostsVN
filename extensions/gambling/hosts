@@ -1,7 +1,7 @@
 # Title: hostsVN Gambling
-# Last modified: 06 Dec 2026 23:08 UTC+7
-# Version: 2612062308
-# Blocked: 66.171 domains
+# Last modified: 22 Dec 2026 16:02 UTC+7
+# Version: 2612221602
+# Blocked: 66.194 domains
 # Only include gambling domains
 # Homepage: https://bigdargon.github.io/hostsVN/
 # GitHub: https://github.com/bigdargon/hostsVN
@@ -2598,6 +2598,7 @@
 0.0.0.0 11win.free
 0.0.0.0 11win.garden
 0.0.0.0 11win.gripe
+0.0.0.0 11win.haus
 0.0.0.0 11win.link
 0.0.0.0 11win.llc
 0.0.0.0 11win.mobi
@@ -31179,6 +31180,7 @@
 0.0.0.0 9bet.diy
 0.0.0.0 9bet.es
 0.0.0.0 9bet.estate
+0.0.0.0 9bet.financial
 0.0.0.0 9bet.fund
 0.0.0.0 9bet.green
 0.0.0.0 9bet.krd
@@ -32133,6 +32135,7 @@
 0.0.0.0 api.9bet.care
 0.0.0.0 api.9bet.diy
 0.0.0.0 api.9bet.es
+0.0.0.0 api.9bet.financial
 0.0.0.0 api.9bet.fund
 0.0.0.0 api.9bet.green
 0.0.0.0 api.9bet.krd
@@ -32187,6 +32190,7 @@
 0.0.0.0 api.ku88.accountant
 0.0.0.0 api.ku88.capital
 0.0.0.0 api.ku88.cool
+0.0.0.0 api.ku88.dance
 0.0.0.0 api.ku88.okinawa
 0.0.0.0 api.ky5528.vip
 0.0.0.0 api.live-tracking.io
@@ -32381,6 +32385,7 @@
 0.0.0.0 asianbgezoho.com
 0.0.0.0 asianext.net
 0.0.0.0 asiapokeronline.com
+0.0.0.0 asinoenchile.com
 0.0.0.0 asmaze.xyz
 0.0.0.0 aspenli.xyz
 0.0.0.0 aspenro.xyz
@@ -36589,6 +36594,7 @@
 0.0.0.0 cdn.vbet88.fun
 0.0.0.0 cdn.y2cdn.com
 0.0.0.0 cdn2-node-h.tc-cdn.com
+0.0.0.0 cdn2.vua88.casa
 0.0.0.0 cdn2.vua88.diy
 0.0.0.0 cdn2.vua88.fans
 0.0.0.0 cdn2.vua88.food
@@ -38547,6 +38553,7 @@
 0.0.0.0 du88.pro
 0.0.0.0 du88.rent
 0.0.0.0 du88.sh
+0.0.0.0 du88.stream
 0.0.0.0 du88.tips
 0.0.0.0 du88.tours
 0.0.0.0 du88.wales
@@ -39777,6 +39784,8 @@
 0.0.0.0 fluc986.com
 0.0.0.0 flux68.com
 0.0.0.0 fly88.llc
+0.0.0.0 fly8811.vip
+0.0.0.0 fly88xinchao.com
 0.0.0.0 fm-88.top
 0.0.0.0 fm33.top
 0.0.0.0 fm666.xyz
@@ -46804,7 +46813,9 @@
 0.0.0.0 juara188.com
 0.0.0.0 juaradafa.com
 0.0.0.0 jubaopen.app
+0.0.0.0 jugabet-vip.cl
 0.0.0.0 jugabet.cl
+0.0.0.0 jugarbet.cl
 0.0.0.0 juguoji.com
 0.0.0.0 jujufox.xyz
 0.0.0.0 jujuhot.xyz
@@ -48696,6 +48707,7 @@
 0.0.0.0 ku88.accountant
 0.0.0.0 ku88.capital
 0.0.0.0 ku88.cool
+0.0.0.0 ku88.dance
 0.0.0.0 ku88.fun
 0.0.0.0 ku88.okinawa
 0.0.0.0 ku88.pro
@@ -51462,6 +51474,7 @@
 0.0.0.0 mu90.com
 0.0.0.0 mu92.com
 0.0.0.0 mu922.com
+0.0.0.0 mubet.band
 0.0.0.0 mubet.best
 0.0.0.0 mubet.care
 0.0.0.0 mubet.dev
@@ -53443,6 +53456,7 @@
 0.0.0.0 play.vaob52.click
 0.0.0.0 play.vic.hair
 0.0.0.0 play.vicclub.ac
+0.0.0.0 play.vicclub.bot
 0.0.0.0 play.vicclub.host
 0.0.0.0 play.vicclub.id
 0.0.0.0 play.vicclub.mx
@@ -53516,6 +53530,7 @@
 0.0.0.0 playsugarhouse.com
 0.0.0.0 playtech.com
 0.0.0.0 playtoapp.net
+0.0.0.0 playuzu.com
 0.0.0.0 playv3chin.net
 0.0.0.0 playvechin.com
 0.0.0.0 playwetten.com
@@ -55933,6 +55948,7 @@
 0.0.0.0 socket.9bet.care
 0.0.0.0 socket.9bet.diy
 0.0.0.0 socket.9bet.es
+0.0.0.0 socket.9bet.financial
 0.0.0.0 socket.9bet.fund
 0.0.0.0 socket.9bet.green
 0.0.0.0 socket.9bet.krd
@@ -55948,6 +55964,7 @@
 0.0.0.0 socket.ku88.accountant
 0.0.0.0 socket.ku88.capital
 0.0.0.0 socket.ku88.cool
+0.0.0.0 socket.ku88.dance
 0.0.0.0 socket.ku88.okinawa
 0.0.0.0 socket.rainbet.com
 0.0.0.0 socket.topbet.top
@@ -57869,6 +57886,7 @@
 0.0.0.0 tx88.la
 0.0.0.0 tx88.land
 0.0.0.0 tx88.llc
+0.0.0.0 tx88.management
 0.0.0.0 tx88.navy
 0.0.0.0 tx88.now
 0.0.0.0 tx88.onl
@@ -59246,6 +59264,7 @@
 0.0.0.0 vicbet.com
 0.0.0.0 vicclub.ac
 0.0.0.0 vicclub.at
+0.0.0.0 vicclub.bot
 0.0.0.0 vicclub.host
 0.0.0.0 vicclub.id
 0.0.0.0 vicclub.ink
@@ -59908,6 +59927,7 @@
 0.0.0.0 vua72.club
 0.0.0.0 vua88.app
 0.0.0.0 vua88.biz
+0.0.0.0 vua88.casa
 0.0.0.0 vua88.club
 0.0.0.0 vua88.com
 0.0.0.0 vua88.diy
@@ -59915,6 +59935,7 @@
 0.0.0.0 vua88.food
 0.0.0.0 vua88.host
 0.0.0.0 vua88.pub
+0.0.0.0 vua88.yachts
 0.0.0.0 vua88play.live
 0.0.0.0 vuabai9.com
 0.0.0.0 vuabai9vn.com
@@ -62026,6 +62047,7 @@
 0.0.0.0 wp.9bet.care
 0.0.0.0 wp.9bet.diy
 0.0.0.0 wp.9bet.es
+0.0.0.0 wp.9bet.financial
 0.0.0.0 wp.9bet.fund
 0.0.0.0 wp.9bet.green
 0.0.0.0 wp.9bet.krd
@@ -62039,6 +62061,7 @@
 0.0.0.0 wp.hdbet.com
 0.0.0.0 wp.ku88.accountant
 0.0.0.0 wp.ku88.capital
+0.0.0.0 wp.ku88.dance
 0.0.0.0 wp.ku88.okinawa
 0.0.0.0 wp.mibet.net
 0.0.0.0 wp.nbet.fan

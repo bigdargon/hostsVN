@@ -1,7 +1,7 @@
 # Title: hostsVN Threat
-# Last modified: 06 Dec 2026 23:08 UTC+7
-# Version: 2612062308
-# Blocked: 4.978 domains
+# Last modified: 22 Dec 2026 16:02 UTC+7
+# Version: 2612221602
+# Blocked: 4.979 domains
 # Only include threat domains
 # Homepage: https://bigdargon.github.io/hostsVN/
 # GitHub: https://github.com/bigdargon/hostsVN
@@ -3654,6 +3654,7 @@
 0.0.0.0 tingiaitrian.com
 0.0.0.0 tingiovang777.com
 0.0.0.0 tingiovangvn.com
+0.0.0.0 tinhay.live
 0.0.0.0 tinhay24h.pro
 0.0.0.0 tinhot247.cc
 0.0.0.0 tinhot24h.pro

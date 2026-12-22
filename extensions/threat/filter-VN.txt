@@ -1,8 +1,8 @@
 ! Title: hostsVN Threat
 ! Description: Only include threat domains (Vietnamese language)
-! Last modified: 06 Dec 2026 23:08 UTC+7
-! Version: 2612062308
-! Blocked: 4.386 rules
+! Last modified: 22 Dec 2026 16:02 UTC+7
+! Version: 2612221602
+! Blocked: 4.387 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -3239,6 +3239,7 @@
 ||tingiaitrian.com^
 ||tingiovang777.com^
 ||tingiovangvn.com^
+||tinhay.live^
 ||tinhay24h.pro^
 ||tinhot247.cc^
 ||tinhot24h.pro^

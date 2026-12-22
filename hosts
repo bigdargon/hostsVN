@@ -1,7 +1,7 @@
 # Title: hostsVN
-# Last modified: 06 Dec 2026 23:08 UTC+7
-# Version: 2612062308
-# Blocked: 18.629 domains
+# Last modified: 22 Dec 2026 16:02 UTC+7
+# Version: 2612221602
+# Blocked: 18.646 domains
 # Please report any ads or problems on GitHub
 # Homepage: https://bigdargon.github.io/hostsVN/
 # GitHub: https://github.com/bigdargon/hostsVN
@@ -1608,6 +1608,7 @@
 0.0.0.0 m.anycast.adnxs.com
 0.0.0.0 mediation.adnxs.com
 0.0.0.0 mobile.anycast.adnxs.com
+0.0.0.0 msft-ssp.adnxs.com
 0.0.0.0 p.adnxs.com
 0.0.0.0 prebid.adnxs.com
 0.0.0.0 rb.adnxs.com
@@ -2268,20 +2269,9 @@
 0.0.0.0 update.postimp-ofw.fyber.com
 0.0.0.0 video.fyber.com
 #[onthe.io]
-0.0.0.0 as.cdn5.onthe.io
 0.0.0.0 cdn.onthe.io
-0.0.0.0 cdn5.onthe.io
-0.0.0.0 do.onthe.io
-0.0.0.0 eu.cdn5.onthe.io
-0.0.0.0 fb.onthe.io
 0.0.0.0 i.onthe.io
-0.0.0.0 na.cdn5.onthe.io
-0.0.0.0 onthe.io
-0.0.0.0 ru.cdn5.onthe.io
-0.0.0.0 tapi.onthe.io
 0.0.0.0 tt.onthe.io
-0.0.0.0 ttt.onthe.io
-0.0.0.0 ws.onthe.io
 #[innity.net]
 0.0.0.0 avd.innity.net
 0.0.0.0 cdn.innity.net
@@ -7075,12 +7065,16 @@
 0.0.0.0 secure.bidvertiser.com
 0.0.0.0 www.bidvertiser.com
 #[connatix.com]
+0.0.0.0 adexchange.connatix.com
+0.0.0.0 adserver.connatix.com
 0.0.0.0 assets.connatix.com
+0.0.0.0 cdm.connatix.com
 0.0.0.0 ck.connatix.com
 0.0.0.0 cks.connatix.com
 0.0.0.0 ins.connatix.com
 0.0.0.0 lit.connatix.com
 0.0.0.0 pl.connatix.com
+0.0.0.0 prebid-server.connatix.com
 #[myfastcdn.com]
 0.0.0.0 16x9.myfastcdn.com
 0.0.0.0 1x1.myfastcdn.com
@@ -10836,6 +10830,8 @@
 0.0.0.0 cdn12359286.ahacdn.me
 0.0.0.0 cdn18685953.ahacdn.me
 0.0.0.0 cdn19641441.ahacdn.me
+0.0.0.0 cdn22904910.ahacdn.me
+0.0.0.0 cdn26121759.ahacdn.me
 0.0.0.0 cdn28786515.ahacdn.me
 0.0.0.0 cdn38871181.ahacdn.me
 0.0.0.0 cdn40657009.ahacdn.me
@@ -10843,8 +10839,10 @@
 0.0.0.0 cdn45602216.ahacdn.me
 0.0.0.0 cdn45892007.ahacdn.me
 0.0.0.0 cdn46501877.ahacdn.me
+0.0.0.0 cdn54405831.ahacdn.me
 0.0.0.0 cdn61962044.ahacdn.me
 0.0.0.0 cdn62004373.ahacdn.me
+0.0.0.0 cdn62542989.ahacdn.me
 0.0.0.0 cdn65182383.ahacdn.me
 0.0.0.0 cdn72891311.ahacdn.me
 0.0.0.0 cdn81910013.ahacdn.me
@@ -12193,10 +12191,14 @@
 0.0.0.0 v7.deviatetracking.com
 0.0.0.0 www.deviatetracking.com
 #[nvidia.com]
-0.0.0.0 events.gfe.nvidia.com
 0.0.0.0 gx-target-experiments-frontend-api.gx.nvidia.com
 0.0.0.0 prod.otel.kaizen.nvidia.com
+#[gfe.nvidia.com]
+0.0.0.0 events.gfe.nvidia.com
 0.0.0.0 telemetry.gfe.nvidia.com
+#[telemetry.data.nvidia.com]
+0.0.0.0 telemetry.data.nvidia.com
+0.0.0.0 events.telemetry.data.nvidia.com
 #[psvgamestudio.com]
 0.0.0.0 promo.psvgamestudio.com
 0.0.0.0 psvpromo.psvgamestudio.com
@@ -12698,6 +12700,12 @@
 0.0.0.0 pbxai.com
 0.0.0.0 cdn.pbxai.com
 0.0.0.0 floor.pbxai.com
+#[split.io]
+0.0.0.0 events.split.io
+0.0.0.0 telemetry.split.io
+#[p7cloud.net]
+0.0.0.0 p7cloud.net
+0.0.0.0 silo66.p7cloud.net
 # --- GroupVN block ---
 #[adtimaserver]
 0.0.0.0 adtimaserver.vn
@@ -15837,6 +15845,7 @@
 0.0.0.0 bewilderedblade.com
 0.0.0.0 bfwzpynoz.com
 0.0.0.0 bg4nxu2u5t.com
+0.0.0.0 bgtwknxqlpp.com
 0.0.0.0 bharalhallahs.com
 0.0.0.0 bhcumsc.com
 0.0.0.0 bhjkpnfsgejvo.com
@@ -15955,6 +15964,7 @@
 0.0.0.0 bronzecedarleaf.com
 0.0.0.0 browsecoherentunrefined.com
 0.0.0.0 browser-update.org
+0.0.0.0 brtggxecmgxexa.com
 0.0.0.0 bruisebaseball.com
 0.0.0.0 brutishlylifevoicing.com
 0.0.0.0 brygella.com
@@ -16235,6 +16245,7 @@
 0.0.0.0 concert.io
 0.0.0.0 concertads-configs.vox-cdn.com
 0.0.0.0 config.safedk.com
+0.0.0.0 conjecturalair-shiponce.com
 0.0.0.0 conjunctionrepresentativepowerless.com
 0.0.0.0 connection1safety.com
 0.0.0.0 connextra.com
@@ -16403,6 +16414,7 @@
 0.0.0.0 d3rjndf2qggsna.cloudfront.net
 0.0.0.0 d3u598arehftfk.cloudfront.net
 0.0.0.0 d3v3bqdndm4erx.cloudfront.net
+0.0.0.0 dabzkorak.in
 0.0.0.0 dadgah.org
 0.0.0.0 dads.wedobest.com.cn
 0.0.0.0 dadsimz.com
@@ -16779,6 +16791,7 @@
 0.0.0.0 flowgo.com
 0.0.0.0 fluencypierre.com
 0.0.0.0 flyingsquirellsmooch.com
+0.0.0.0 fmituzwu.de
 0.0.0.0 fnbauniukvi.com
 0.0.0.0 fnzocmpkp.com
 0.0.0.0 fo.nattierfalsest.rest
@@ -17065,6 +17078,7 @@
 0.0.0.0 hppvkbfcuq.com
 0.0.0.0 hpzplstvlj.com
 0.0.0.0 hqhxfrcxxky.com
+0.0.0.0 hqoobutlpmuai.com
 0.0.0.0 htlbid.com
 0.0.0.0 httpool.com
 0.0.0.0 hue2n.com
@@ -17170,6 +17184,7 @@
 0.0.0.0 influencedsuited.com
 0.0.0.0 infopicked.com
 0.0.0.0 information.com
+0.0.0.0 infoxnet.org
 0.0.0.0 ingameads.gameloft.com
 0.0.0.0 inkfeedmausoleum.com
 0.0.0.0 inklinkor.com
@@ -17353,6 +17368,7 @@
 0.0.0.0 kontera.com
 0.0.0.0 korgiejoinyou.com
 0.0.0.0 kostprice.com
+0.0.0.0 kqulinyfwbkyef.com
 0.0.0.0 kqzyfj.com
 0.0.0.0 krisydark.com
 0.0.0.0 krjxhvyyzp.com
@@ -17475,6 +17491,7 @@
 0.0.0.0 lwxoothcoq.com
 0.0.0.0 lyssapebble.com
 0.0.0.0 lytics.io
+0.0.0.0 lz.korunaunbrand.com
 0.0.0.0 lziawdwi.in
 0.0.0.0 lzjl.com
 0.0.0.0 lzoazzruvkze.com
@@ -17938,6 +17955,7 @@
 0.0.0.0 onlinerewardcenter.com
 0.0.0.0 onmanectrictor.com
 0.0.0.0 onmawmojth.com
+0.0.0.0 onmgaqjtedci.in
 0.0.0.0 onmobile.com
 0.0.0.0 onstunkyr.com
 0.0.0.0 onwardperishvaluables.com
@@ -18026,6 +18044,7 @@
 0.0.0.0 pagiwp.com
 0.0.0.0 palaceunlituntouched.com
 0.0.0.0 palaroleg.guru
+0.0.0.0 palatablebunch.com
 0.0.0.0 paleleaf.com
 0.0.0.0 pallet.fm
 0.0.0.0 panclndhgcpktf.com
@@ -18296,6 +18315,7 @@
 0.0.0.0 pushpong.net
 0.0.0.0 pushqwer.com
 0.0.0.0 pushsar.com
+0.0.0.0 pushub.net
 0.0.0.0 pusishegre.com
 0.0.0.0 puwpush.com
 0.0.0.0 pvclouds.com
@@ -18917,6 +18937,7 @@
 0.0.0.0 tb.baimgfroggd.site
 0.0.0.0 tcads.net
 0.0.0.0 tcugibodvow.in
+0.0.0.0 td.antsyunboned.com
 0.0.0.0 tealeaf.com
 0.0.0.0 tealium.com
 0.0.0.0 tealiumiq.com
@@ -19437,6 +19458,7 @@
 0.0.0.0 wucdrynukof.in
 0.0.0.0 wuzbhjpvsf.com
 0.0.0.0 wvhba6470p.com
+0.0.0.0 ww.ozotypealisp.com
 0.0.0.0 wwpvpbktgoets.space
 0.0.0.0 www-banner.chat.ru
 0.0.0.0 www.520click.com
@@ -19897,7 +19919,6 @@
 0.0.0.0 events.ocdn.eu
 0.0.0.0 events.redditmedia.com
 0.0.0.0 events.shoplytics.com
-0.0.0.0 events.split.io
 0.0.0.0 events.statsigapi.net
 0.0.0.0 everestjs.net
 0.0.0.0 eviltracker.net

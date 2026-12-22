@@ -1429,6 +1429,7 @@ m.adnxs.com
 m.anycast.adnxs.com
 mediation.adnxs.com
 mobile.anycast.adnxs.com
+msft-ssp.adnxs.com
 p.adnxs.com
 prebid.adnxs.com
 rb.adnxs.com
@@ -2044,20 +2045,9 @@ skadnetworks.fyber.com
 tracker.fyber.com
 update.postimp-ofw.fyber.com
 video.fyber.com
-as.cdn5.onthe.io
 cdn.onthe.io
-cdn5.onthe.io
-do.onthe.io
-eu.cdn5.onthe.io
-fb.onthe.io
 i.onthe.io
-na.cdn5.onthe.io
-onthe.io
-ru.cdn5.onthe.io
-tapi.onthe.io
 tt.onthe.io
-ttt.onthe.io
-ws.onthe.io
 avd.innity.net
 cdn.innity.net
 cdn.media.innity.net
@@ -6447,12 +6437,16 @@ bdv.bidvertiser.com
 bidvertiser.com
 secure.bidvertiser.com
 www.bidvertiser.com
+adexchange.connatix.com
+adserver.connatix.com
 assets.connatix.com
+cdm.connatix.com
 ck.connatix.com
 cks.connatix.com
 ins.connatix.com
 lit.connatix.com
 pl.connatix.com
+prebid-server.connatix.com
 16x9.myfastcdn.com
 1x1.myfastcdn.com
 3x2.myfastcdn.com
@@ -9620,6 +9614,8 @@ cdn11763314.ahacdn.me
 cdn12359286.ahacdn.me
 cdn18685953.ahacdn.me
 cdn19641441.ahacdn.me
+cdn22904910.ahacdn.me
+cdn26121759.ahacdn.me
 cdn28786515.ahacdn.me
 cdn38871181.ahacdn.me
 cdn40657009.ahacdn.me
@@ -9627,8 +9623,10 @@ cdn44221613.ahacdn.me
 cdn45602216.ahacdn.me
 cdn45892007.ahacdn.me
 cdn46501877.ahacdn.me
+cdn54405831.ahacdn.me
 cdn61962044.ahacdn.me
 cdn62004373.ahacdn.me
+cdn62542989.ahacdn.me
 cdn65182383.ahacdn.me
 cdn72891311.ahacdn.me
 cdn81910013.ahacdn.me
@@ -10676,10 +10674,12 @@ tracker.ads.sportradar.com
 deviatetracking.com
 v7.deviatetracking.com
 www.deviatetracking.com
-events.gfe.nvidia.com
 gx-target-experiments-frontend-api.gx.nvidia.com
 prod.otel.kaizen.nvidia.com
+events.gfe.nvidia.com
 telemetry.gfe.nvidia.com
+telemetry.data.nvidia.com
+events.telemetry.data.nvidia.com
 promo.psvgamestudio.com
 psvpromo.psvgamestudio.com
 trackdesk.com
@@ -11092,6 +11092,10 @@ jssdk.juneworewyjyna.com
 pbxai.com
 cdn.pbxai.com
 floor.pbxai.com
+events.split.io
+telemetry.split.io
+p7cloud.net
+silo66.p7cloud.net
 adtimaserver.vn
 api.adtimaserver.vn
 log.adtimaserver.vn
@@ -14037,6 +14041,7 @@ betteradsystem.com
 bewilderedblade.com
 bfwzpynoz.com
 bg4nxu2u5t.com
+bgtwknxqlpp.com
 bharalhallahs.com
 bhcumsc.com
 bhjkpnfsgejvo.com
@@ -14155,6 +14160,7 @@ broadsidedaisysanta.com
 bronzecedarleaf.com
 browsecoherentunrefined.com
 browser-update.org
+brtggxecmgxexa.com
 bruisebaseball.com
 brutishlylifevoicing.com
 brygella.com
@@ -14435,6 +14441,7 @@ conceiveerrandblend.com
 concert.io
 concertads-configs.vox-cdn.com
 config.safedk.com
+conjecturalair-shiponce.com
 conjunctionrepresentativepowerless.com
 connection1safety.com
 connextra.com
@@ -14603,6 +14610,7 @@ d3oy68whu51rnt.cloudfront.net
 d3rjndf2qggsna.cloudfront.net
 d3u598arehftfk.cloudfront.net
 d3v3bqdndm4erx.cloudfront.net
+dabzkorak.in
 dadgah.org
 dads.wedobest.com.cn
 dadsimz.com
@@ -14979,6 +14987,7 @@ flowerstreatment.com
 flowgo.com
 fluencypierre.com
 flyingsquirellsmooch.com
+fmituzwu.de
 fnbauniukvi.com
 fnzocmpkp.com
 fo.nattierfalsest.rest
@@ -15265,6 +15274,7 @@ howdoesin.net
 hppvkbfcuq.com
 hpzplstvlj.com
 hqhxfrcxxky.com
+hqoobutlpmuai.com
 htlbid.com
 httpool.com
 hue2n.com
@@ -15370,6 +15380,7 @@ infinityads.com
 influencedsuited.com
 infopicked.com
 information.com
+infoxnet.org
 ingameads.gameloft.com
 inkfeedmausoleum.com
 inklinkor.com
@@ -15553,6 +15564,7 @@ konradsheriff.com
 kontera.com
 korgiejoinyou.com
 kostprice.com
+kqulinyfwbkyef.com
 kqzyfj.com
 krisydark.com
 krjxhvyyzp.com
@@ -15675,6 +15687,7 @@ lwonclbench.com
 lwxoothcoq.com
 lyssapebble.com
 lytics.io
+lz.korunaunbrand.com
 lziawdwi.in
 lzjl.com
 lzoazzruvkze.com
@@ -16138,6 +16151,7 @@ onlinecashmethod.com
 onlinerewardcenter.com
 onmanectrictor.com
 onmawmojth.com
+onmgaqjtedci.in
 onmobile.com
 onstunkyr.com
 onwardperishvaluables.com
@@ -16226,6 +16240,7 @@ pageranktop.com
 pagiwp.com
 palaceunlituntouched.com
 palaroleg.guru
+palatablebunch.com
 paleleaf.com
 pallet.fm
 panclndhgcpktf.com
@@ -16496,6 +16511,7 @@ pushno.com
 pushpong.net
 pushqwer.com
 pushsar.com
+pushub.net
 pusishegre.com
 puwpush.com
 pvclouds.com
@@ -17117,6 +17133,7 @@ tawdryson.com
 tb.baimgfroggd.site
 tcads.net
 tcugibodvow.in
+td.antsyunboned.com
 tealeaf.com
 tealium.com
 tealiumiq.com
@@ -17637,6 +17654,7 @@ wtlive.com
 wucdrynukof.in
 wuzbhjpvsf.com
 wvhba6470p.com
+ww.ozotypealisp.com
 wwpvpbktgoets.space
 www-banner.chat.ru
 www.520click.com
@@ -18096,7 +18114,6 @@ events.mapbox.com
 events.ocdn.eu
 events.redditmedia.com
 events.shoplytics.com
-events.split.io
 events.statsigapi.net
 everestjs.net
 eviltracker.net

@@ -1,8 +1,8 @@
 ! Title: hostsVN Gambling
 ! Description: Only include gambling domains
-! Last modified: 06 Dec 2026 23:08 UTC+7
-! Version: 2612062308
-! Blocked: 65.103 rules
+! Last modified: 22 Dec 2026 16:02 UTC+7
+! Version: 2612221602
+! Blocked: 65.126 rules
 ! Expires: 1 days (update frequency)
 ! Homepage: https://bigdargon.github.io/hostsVN/
 !
@@ -2595,6 +2595,7 @@
 ||11win.free^
 ||11win.garden^
 ||11win.gripe^
+||11win.haus^
 ||11win.link^
 ||11win.llc^
 ||11win.mobi^
@@ -31186,6 +31187,7 @@
 ||9bet.diy^
 ||9bet.es^
 ||9bet.estate^
+||9bet.financial^
 ||9bet.fund^
 ||9bet.green^
 ||9bet.krd^
@@ -32142,6 +32144,7 @@
 ||api.9bet.care^
 ||api.9bet.diy^
 ||api.9bet.es^
+||api.9bet.financial^
 ||api.9bet.fund^
 ||api.9bet.green^
 ||api.9bet.krd^
@@ -32196,6 +32199,7 @@
 ||api.ku88.accountant^
 ||api.ku88.capital^
 ||api.ku88.cool^
+||api.ku88.dance^
 ||api.ku88.okinawa^
 ||api.ky5528.vip^
 ||api.live-tracking.io^
@@ -32390,6 +32394,7 @@
 ||asianbgezoho.com^
 ||asianext.net^
 ||asiapokeronline.com^
+||asinoenchile.com^
 ||asmaze.xyz^
 ||aspenli.xyz^
 ||aspenro.xyz^
@@ -36598,6 +36603,7 @@
 ||cdn.vbet88.fun^
 ||cdn.y2cdn.com^
 ||cdn2-node-h.tc-cdn.com^
+||cdn2.vua88.casa^
 ||cdn2.vua88.diy^
 ||cdn2.vua88.fans^
 ||cdn2.vua88.food^
@@ -38560,6 +38566,7 @@
 ||du88.pro^
 ||du88.rent^
 ||du88.sh^
+||du88.stream^
 ||du88.tips^
 ||du88.tours^
 ||du88.wales^
@@ -39790,6 +39797,8 @@
 ||fluc986.com^
 ||flux68.com^
 ||fly88.llc^
+||fly8811.vip^
+||fly88xinchao.com^
 ||fm-88.top^
 ||fm33.top^
 ||fm666.xyz^
@@ -46821,7 +46830,9 @@
 ||juara188.com^
 ||juaradafa.com^
 ||jubaopen.app^
+||jugabet-vip.cl^
 ||jugabet.cl^
+||jugarbet.cl^
 ||juguoji.com^
 ||jujufox.xyz^
 ||jujuhot.xyz^
@@ -48713,6 +48724,7 @@
 ||ku88.accountant^
 ||ku88.capital^
 ||ku88.cool^
+||ku88.dance^
 ||ku88.fun^
 ||ku88.okinawa^
 ||ku88.pro^
@@ -51482,6 +51494,7 @@
 ||mu90.com^
 ||mu92.com^
 ||mu922.com^
+||mubet.band^
 ||mubet.best^
 ||mubet.care^
 ||mubet.dev^
@@ -53464,6 +53477,7 @@
 ||play.vaob52.click^
 ||play.vic.hair^
 ||play.vicclub.ac^
+||play.vicclub.bot^
 ||play.vicclub.host^
 ||play.vicclub.id^
 ||play.vicclub.mx^
@@ -53537,6 +53551,7 @@
 ||playsugarhouse.com^
 ||playtech.com^
 ||playtoapp.net^
+||playuzu.com^
 ||playv3chin.net^
 ||playvechin.com^
 ||playwetten.com^
@@ -55960,6 +55975,7 @@
 ||socket.9bet.care^
 ||socket.9bet.diy^
 ||socket.9bet.es^
+||socket.9bet.financial^
 ||socket.9bet.fund^
 ||socket.9bet.green^
 ||socket.9bet.krd^
@@ -55975,6 +55991,7 @@
 ||socket.ku88.accountant^
 ||socket.ku88.capital^
 ||socket.ku88.cool^
+||socket.ku88.dance^
 ||socket.ku88.okinawa^
 ||socket.rainbet.com^
 ||socket.topbet.top^
@@ -57896,6 +57913,7 @@
 ||tx88.la^
 ||tx88.land^
 ||tx88.llc^
+||tx88.management^
 ||tx88.navy^
 ||tx88.now^
 ||tx88.onl^
@@ -59274,6 +59292,7 @@
 ||vicbet.com^
 ||vicclub.ac^
 ||vicclub.at^
+||vicclub.bot^
 ||vicclub.host^
 ||vicclub.id^
 ||vicclub.ink^
@@ -59938,6 +59957,7 @@
 ||vua72.club^
 ||vua88.app^
 ||vua88.biz^
+||vua88.casa^
 ||vua88.club^
 ||vua88.com^
 ||vua88.diy^
@@ -59945,6 +59965,7 @@
 ||vua88.food^
 ||vua88.host^
 ||vua88.pub^
+||vua88.yachts^
 ||vua88play.live^
 ||vuabai9.com^
 ||vuabai9vn.com^
@@ -62057,6 +62078,7 @@
 ||wp.9bet.care^
 ||wp.9bet.diy^
 ||wp.9bet.es^
+||wp.9bet.financial^
 ||wp.9bet.fund^
 ||wp.9bet.green^
 ||wp.9bet.krd^
@@ -62070,6 +62092,7 @@
 ||wp.hdbet.com^
 ||wp.ku88.accountant^
 ||wp.ku88.capital^
+||wp.ku88.dance^
 ||wp.ku88.okinawa^
 ||wp.mibet.net^
 ||wp.nbet.fan^
